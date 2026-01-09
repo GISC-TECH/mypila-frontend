@@ -1,0 +1,38 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+README*
+
+# Docker
+Dockerfile
+docker-compose*.yml
+
+# Dependencies (will be installed during build)
+node_modules
+
+# Environment files
+.env*
+
+# Test files and coverage
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+coverage/
+__tests__/
+
+# Build output (will be created during build)
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Debug files
+*.log
+npm-debug.log*
